@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            background-color: #F5F0E6;
+            color: #25364A;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            padding: 1.5rem 1rem;
+            background-color: #F5F0E6;
+            color: #2563A6;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: clamp(1.5rem, 4vw, 2.5rem);
+        }
+
+        main {
+            display: flex;
+            justify-content: center;
+            padding: 2rem 0;
+        }
+
+        .drill-illustration {
+            position: relative;
+            width: 50vw;
+            outline: none;
+        }
+
+        .drill-illustration svg {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .drill-label {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            padding: 0.6rem 1rem;
+            border-radius: 0.4rem;
+            background: rgba(26, 43, 36, 0.9);
+            color: #fff;
+            font-size: clamp(1rem, 2vw, 1.5rem);
+            opacity: 0;
+            transform: translate(-50%, -50%);
+            transition: opacity 180ms ease;
+            pointer-events: none;
+        }
+
+        .drill-illustration:hover .drill-label,
+        .drill-illustration:focus .drill-label {
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>필요한 물건, 우리 동네에서</h1>
+    </header>
+    <main>
+        <div class="drill-illustration" tabindex="0" role="img" aria-label="전동드릴 일러스트">
+            <svg viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <ellipse cx="300" cy="340" rx="205" ry="20" fill="#D9D0C0"/>
+                <path d="M119 110Q119 85 146 85H355Q385 85 397 112L414 151V217H363L338 238H151Q119 238 119 207Z" fill="#E5A62B" stroke="#293B36" stroke-width="9" stroke-linejoin="round"/>
+                <path d="M146 105H332Q352 105 359 124L370 151H146Z" fill="#F2C35E"/>
+                <path d="M394 130H444L462 151V191L444 209H402Z" fill="#566B60" stroke="#293B36" stroke-width="8" stroke-linejoin="round"/>
+                <path d="M459 151H505V190H459Z" fill="#AEB8AE" stroke="#293B36" stroke-width="8"/>
+                <path d="M505 163H554V178H505Z" fill="#68766D" stroke="#293B36" stroke-width="6" stroke-linejoin="round"/>
+                <path d="M204 232H327L310 277L344 296L326 323Q318 335 303 335H233Q218 335 212 321L174 250Q168 237 182 232Z" fill="#52665B" stroke="#293B36" stroke-width="9" stroke-linejoin="round"/>
+                <path d="M215 249L246 306H298L277 285L291 249Z" fill="#F5F0E6"/>
+                <path d="M235 334H331Q346 334 350 348V358H229V347Q229 334 235 334Z" fill="#36483F" stroke="#293B36" stroke-width="8" stroke-linejoin="round"/>
+                <path d="M177 129H198V194H177Z" fill="#566B60"/>
+                <circle cx="158" cy="218" r="7" fill="#293B36"/>
+                <path d="M284 239Q291 225 307 225H335Q346 225 350 236L340 246H288Z" fill="#D88C1D" stroke="#293B36" stroke-width="6" stroke-linejoin="round"/>
+                <path d="M382 111L397 126" stroke="#293B36" stroke-width="8" stroke-linecap="round"/>
+                <path d="M139 87L139 64H175V86" fill="#52665B" stroke="#293B36" stroke-width="8" stroke-linejoin="round"/>
+                <path d="M126 64H188" stroke="#293B36" stroke-width="9" stroke-linecap="round"/>
+            </svg>
+            <span class="drill-label">전동드릴</span>
+        </div>
+    </main>
+</body>
+</html>
